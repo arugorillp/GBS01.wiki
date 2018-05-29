@@ -10,6 +10,7 @@
 5. NLTK book
 6. [Introduction to Probability Bertseskas](https://drive.google.com/file/d/0BwVf6U_4p7vlaDZLaWU0WDhzd2M/view)
 7. [Elementary Statistics](https://drive.google.com/file/d/0BwVf6U_4p7vlQ2pheVV6cGxJVXc/view)
+8. [Neural Networking](http://neuralnetworksanddeeplearning.com/chap1.html)
 
 ## Misc Tech books to refer
 1. [GIT](https://git-scm.com/book/en/v2)
