@@ -10,7 +10,22 @@
 5. NLTK book
 6. [Introduction to Probability Bertseskas](https://drive.google.com/file/d/0BwVf6U_4p7vlaDZLaWU0WDhzd2M/view)
 7. [Elementary Statistics](https://drive.google.com/file/d/0BwVf6U_4p7vlQ2pheVV6cGxJVXc/view)
-8. [Neural Networking](http://neuralnetworksanddeeplearning.com/chap1.html)
+### Deep Learning
+8. Neural and Deep 
+   a. [Neural Networking](http://neuralnetworksanddeeplearning.com/chap1.html)
+   b. [Deep Learning - Stanford](https://cs.stanford.edu/~quocle/tutorial1.pdf)
+   c. [Deep Learning - CMU](http://deeplearning.cs.cmu.edu/)
+   d. [Deep Learning - NYU](https://cilvr.cs.nyu.edu/doku.php?id=deeplearning:slides:start)
+   e. [Deep Learning - Microsoft Book Statistical Signal Processing](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/DeepLearning-NowPublishing-Vol7-SIG-039.pdf)
+   f. [Deep Learning Book](https://www.deeplearningbook.org/)
+### Machine Learning
+9. [ML Python intro](https://machinelearningmastery.com/implement-perceptron-algorithm-scratch-python/)
+   Check the blogs for more info on learning various other methods
+10. [Information Processing Models in neuroscience and psychology](http://www.rctn.org/bruno/npb163/)
+11. [Andrej Karpathy's neural network](http://karpathy.github.io/neuralnets/)
+    a. [Code for above](https://github.com/karpathy/neuraltalk)
+    b. [Andrej's paper- visual images to semantics](https://cs.stanford.edu/people/karpathy/deepimagesent/)
+
 
 ## Misc Tech books to refer
 1. [GIT](https://git-scm.com/book/en/v2)
