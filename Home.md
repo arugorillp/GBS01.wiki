@@ -31,14 +31,20 @@
 1. [GIT](https://git-scm.com/book/en/v2)
 
 
-# Colleges and Companies research in AI/ML
+## Colleges and Companies research in AI/ML
 
  * http://whirl.cs.ox.ac.uk/research/ on Deep Learning
 
-# Applications
+## Applications
 
 What is the chance, what you are thinking, has been thought, planned & executed? 100%
 Even then keep adding all the applications here
+
+### OCR for math
+
+### Body Language
+
+### Human emotions (voice & body language)
 
 ### Lip Reading
   applications - Skype noisy env, in a meeting can't talk loud - 
