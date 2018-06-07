@@ -31,3 +31,9 @@
 1. [GIT](https://git-scm.com/book/en/v2)
 
 
+# Applications
+
+What is the chance, what you are thinking, has been thought, planned & executed? 100%
+Even then keep adding all the applications here
+
+* [Lip Reading](https://www.technologyreview.com/s/602949/ai-has-beaten-humans-at-lip-reading/)
