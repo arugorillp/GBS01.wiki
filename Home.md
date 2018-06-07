@@ -37,7 +37,8 @@ What is the chance, what you are thinking, has been thought, planned & executed?
 Even then keep adding all the applications here
 
 ### Lip Reading
-  
+  applications - Skype noisy env, in a meeting can't talk loud - 
   * [Lip Reading](https://www.technologyreview.com/s/602949/ai-has-beaten-humans-at-lip-reading/)
   * https://github.com/astorfi/lip-reading-deeplearning
   * https://arxiv.org/abs/1802.05521 : Paper on it
+  
