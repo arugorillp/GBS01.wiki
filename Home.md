@@ -31,6 +31,10 @@
 1. [GIT](https://git-scm.com/book/en/v2)
 
 
+# Colleges and Companies research in AI/ML
+
+ * http://whirl.cs.ox.ac.uk/research/ on Deep Learning
+
 # Applications
 
 What is the chance, what you are thinking, has been thought, planned & executed? 100%
