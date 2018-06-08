@@ -52,3 +52,7 @@ Even then keep adding all the applications here
   * https://github.com/astorfi/lip-reading-deeplearning
   * https://arxiv.org/abs/1802.05521 : Paper on it
   
+
+## Hardware related aspects
+
+How does various NPU, GPU, etc help in speeding up the computation?
